@@ -1,0 +1,11 @@
+Python
+Java
+SQL
+React
+Django
+Flask
+AWS
+Docker
+Machine Learning
+HTML
+CSS
